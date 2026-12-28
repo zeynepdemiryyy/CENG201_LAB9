@@ -1,5 +1,5 @@
 /*
- * Name: SAFİYE ZEYNEP DEMİRYÜLEK
+ * Name: ZEYNEP DEMİRYÜLEK
  * Student ID: 240440010
  * Date: 14/12/2026
  */
